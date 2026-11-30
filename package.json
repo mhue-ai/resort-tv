@@ -1,0 +1,12 @@
+{
+  "name": "resort-tv-prototype",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests.mjs channel-relay.test.mjs park-catalog.test.mjs music-library.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
