@@ -1,0 +1,26 @@
+[
+  {
+    "Path": "C:\\CodexWork\\android-toolchain\\jdk.zip",
+    "Bytes": 191150540
+  },
+  {
+    "Path": "C:\\CodexWork\\android-toolchain\\gradle.zip",
+    "Bytes": 136920070
+  },
+  {
+    "Path": "C:\\CodexWork\\android-toolchain\\sdk-tools.zip",
+    "Bytes": 143040480
+  },
+  {
+    "Path": "C:\\CodexWork\\tikicow-release-20261027\\resort-tv\\android-integrate.cjs",
+    "Bytes": 3723
+  },
+  {
+    "Path": "C:\\CodexWork\\tikicow-release-20261027\\resort-tv\\android-finalize.cjs",
+    "Bytes": 1001
+  },
+  {
+    "Path": "C:\\CodexWork\\tikicow-release-20261027\\resort-tv\\android-verify.cjs",
+    "Bytes": 917
+  }
+]
