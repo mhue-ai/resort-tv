@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "brand": {
+    "name": "Tiki Cow Island Resort",
+    "subtitle": "YOUR RESORT AT HOME",
+    "monogram": "TC",
+    "family": "Miller family",
+    "logo": "",
+    "background": ""
+  },
+  "colors": {
+    "navy": "#102b50",
+    "blue": "#254e79",
+    "gold": "#e6c78b",
+    "cream": "#fbf6e9",
+    "muted": "#a6bdd3",
+    "sky": "#284e77",
+    "horizon": "#c99385",
+    "land": "#163d55",
+    "water": "#294e68",
+    "ribbon": "#833c48",
+    "welcomeBand": "#254e91",
+    "navSurface": "#f5e6d5",
+    "navInk": "#263b56",
+    "panel": "#163f7a"
+  },
+  "fonts": {
+    "heading": "Georgia, serif",
+    "body": "Segoe UI, sans-serif"
+  },
+  "layout": {
+    "sidebar": 28,
+    "radius": 0
+  },
+  "settings": {
+    "tripDate": "",
+    "rotationSeconds": 18,
+    "reducedMotion": false,
+    "parkIds": [
+      "75ea578a-adc8-4116-a54d-dccb60765ef9",
+      "47f90d2c-e191-4239-a466-5892ef59a88b",
+      "288747d1-8b4f-4a64-867e-ea7c9b27bad8",
+      "1c84a229-8862-4648-9c71-378ddd2c7693"
+    ],
+    "autoRotate": true
+  },
+  "copy": {
+    "welcome": "Welcome home,",
+    "eyebrow": "A LITTLE CLOSER TO THE MAGIC",
+    "welcomeNote": "Let the everyday drift away.",
+    "welcomeTab": "Welcome",
+    "channelTab": "Resort channel",
+    "waitsTab": "Wait times",
+    "countdownTab": "Your vacation",
+    "today": "Today in the parks",
+    "channelTitle": "A day of possibilities",
+    "channelNote": "Park hours, showtimes & a little inspiration",
+    "waitsTitle": "Find your next adventure",
+    "countdownTitle": "Something wonderful awaits",
+    "countdownNote": "The best memories begin with a little anticipation.",
+    "footer": "YOUR WINDOW TO A LITTLE WONDER",
+    "noTrip": "Your next chapter awaits",
+    "setTrip": "Set a vacation date in Personalize",
+    "minuteLabel": "MIN",
+    "parkTimeLabel": "ORLANDO TIME"
+  },
+  "artwork": {
+    "welcome": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1600/900/75/dam/disney-world/resorts/riviera-resort/overview/riviera-art-16x9.jpg",
+    "magicKingdom": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1600/900/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/attractions/cinderella-castle/0506ZK_0106MS-16x9.jpg",
+    "epcot": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1600/900/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/attractions/spaceship-earth/1222ZQ_0247MS_JLM-16x9.jpg",
+    "hollywood": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1600/900/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/attractions/hollywood-tower-of-terror/Disneys-Hollywood-Studios-27-16x9.jpg",
+    "animalKingdom": "https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/1600/900/75/vision-dam/digital/parks-platform/parks-global-assets/disney-world/attractions/tree-of-life/tree-of-life-gallery01-16x9.jpg",
+    "generic": ""
+  },
+  "music": {
+    "volume": 0.22,
+    "tracks": [
+      {
+        "title": "Enchanted Journey",
+        "artist": "Kevin MacLeod",
+        "url": "/music/enchanted-journey.mp3",
+        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100799",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "title": "Enchanted Valley",
+        "artist": "Kevin MacLeod",
+        "url": "/music/enchanted-valley.mp3",
+        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200093",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "title": "Cattails",
+        "artist": "Kevin MacLeod",
+        "url": "/music/cattails.mp3",
+        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100743",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "title": "Carefree",
+        "artist": "Kevin MacLeod",
+        "url": "/music/carefree.mp3",
+        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "title": "Easy Lemon",
+        "artist": "Kevin MacLeod",
+        "url": "/music/easy-lemon.mp3",
+        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200076",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "title": "Bossa Antigua",
+        "artist": "Kevin MacLeod",
+        "url": "/music/bossa-antigua.mp3",
+        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700069",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "title": "Local Forecast - Slower",
+        "artist": "Kevin MacLeod",
+        "url": "/music/local-forecast-slower.mp3",
+        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300011",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "title": "Beachfront Celebration",
+        "artist": "Kevin MacLeod",
+        "url": "/music/beachfront-celebration.mp3",
+        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200022",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+# Packaged/generated artifacts and local secrets
+*.apk
+*.aab
+*.jks
+*.keystore
+.env
+.env.*
+node_modules/
