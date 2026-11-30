@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.tikicow.resorttv.ParkNormalizerTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-30T01:28:52" hostname="CHIEF" time="0.005">
+  <properties/>
+  <testcase name="malformedFeedCannotBecomeFreshEmptyData" classname="com.tikicow.resorttv.ParkNormalizerTest" time="0.002"/>
+  <testcase name="schedulePreservesOffsets" classname="com.tikicow.resorttv.ParkNormalizerTest" time="0.001"/>
+  <testcase name="rejectsDuplicateIds" classname="com.tikicow.resorttv.ParkNormalizerTest" time="0.0"/>
+  <testcase name="unknownWaitIsNotZero" classname="com.tikicow.resorttv.ParkNormalizerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
